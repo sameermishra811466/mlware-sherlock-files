@@ -1,0 +1,9 @@
+cat > .gitignore << 'EOF'
+processed/
+checkpoints/*.pth
+__pycache__/
+*.pyc
+.DS_Store
+submission.csv
+*.npy
+EOF
